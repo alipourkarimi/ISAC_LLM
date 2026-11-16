@@ -1,6 +1,6 @@
 # ISAC + AI papers on arXiv
 
-Generated on 2026-11-09 via arXiv.
+Generated on 2026-11-16 via arXiv.
 
 ## Large Language Models (LLMs)
 
@@ -67,6 +67,12 @@ Generated on 2026-11-09 via arXiv.
 
 ## Generative AI / Diffusion Models
 
+### [Prospective Importance-based Cognitive Pilot Design for Semantic Sensing in ISAC Systems](http://arxiv.org/abs/2611.12082v1)
+
+- **arXiv:** 2611.12082v1 · 2026-11-09 · Guanping Shang, Anzheng Tang, Zeyan Zhuang et al.
+
+> Semantic sensing enables integrated sensing and communication (ISAC) systems to acquire environmental information relevant to downstream tasks. However, existing pilot design methods either rely on static pilot configurations or learn end-to-end pilot selection policies, without explicitly evaluating the semantic contribution of candidate pilot locations. In this work, we propose a cognitive semantic sensing framework for human activity recognition in orthogonal frequency division multiplexing (OFDM)-ISAC systems. Rather than directly learning a high-dimensional mapping from observations to pilot locations, we introduce a semantic importance weight (SIW) to measure the semantic contribution of each candidate pilot location. Leveraging the information bottleneck (IB) principle and the mutual information-minimum mean-square error (I-MMSE) relationship, SIW assigns high values to future time-frequency (TF) channel coefficients that are both difficult to infer from the preceding observations and valuable for downstream inference. To efficiently obtain the SIW, we further develop a conditional diffusion model that predicts the corresponding uncertainty through denoising covariance estimation. Experiments on a real-world Wi-Fi sensing dataset show that the proposed method consistently outperforms baselines across different signal-to-noise ratios (SNRs) and pilot budgets.
+
 ### [Generative Diffusion Models for Secure UAV-ISAC with Real-Time Target Tracking](http://arxiv.org/abs/2610.28309v1)
 
 - **arXiv:** 2610.28309v1 · 2026-10-20 · Homa Nikbakht, Yonina C. Eldar, H. Vincent Poor
@@ -120,12 +126,6 @@ Generated on 2026-11-09 via arXiv.
 - **arXiv:** 2509.05565v2 · 2025-09-06 · Zhihao Tao, Athina Petropulu, H. Vincent Poor
 
 > We propose a novel approach to achieve physical layer security for integrated sensing and communication (ISAC) systems operating in the presence of targets that may be eavesdroppers. The system is aided by a time-modulated intelligent reflecting surface (TM-IRS), which is configured to preserve the integrity of the transmitted data at one or more legitimate communication users (CUs) while making them appear scrambled in all other directions. The TM-IRS design leverages a generative flow network (GFlowNet) framework to learn a stochastic policy that samples high-performing TM-IRS configurations from a vast discrete parameter space. Specifically, we begin by formulating the achievable sum rate for the legitimate CUs and the beampattern gain toward the target direction, based on which we construct reward functions for GFlowNets that jointly capture both communication and sensing performance. The TM-IRS design is modeled as a deterministic Markov decision process (MDP), where each terminal state corresponds to a complete configuration of TM-IRS parameters. GFlowNets, parametrized by deep neural networks are employed to learn a stochastic policy that samples TM-IRS parameter sets with probability proportional to their associated reward. Experimental results demonstrate the effectiveness of the proposed GFlowNet-based method in integrating sensing, communication and security simultaneously, and also exhibit significant sampling efficiency as compared to the exhaustive combinatorial search and enhanced robustness against the existing benchmarks of physical layer security.
-
-### [Content Accuracy and Quality Aware Resource Allocation Based on LP-Guided DRL for ISAC-Driven AIGC Networks](http://arxiv.org/abs/2508.12079v2)
-
-- **arXiv:** 2508.12079v2 · 2025-08-16 · Ningzhe Shi, Yiqing Zhou, Ling Liu et al.
-
-> Integrated sensing and communication (ISAC) can enhance artificial intelligence-generated content (AIGC) networks by providing efficient sensing and transmission. Existing AIGC services usually assume that the accuracy of the generated content can be ensured, given accurate input data and prompt, thus only the content generation quality (CGQ) is concerned. However, it is not applicable in ISAC-based AIGC networks, where content generation is based on inaccurate sensed data. Moreover, the AIGC model itself introduces generation errors, which depend on the number of generating steps (i.e., computing resources). To assess the quality of experience of ISAC-based AIGC services, we propose a content accuracy and quality aware service assessment metric (CAQA). Since allocating more resources to sensing and generating improves content accuracy but may reduce communication quality, and vice versa, this sensing-generating (computing)-communication three-dimensional resource tradeoff must be optimized to maximize the average CAQA (AvgCAQA) across all users with AIGC (CAQA-AIGC). This problem is NP-hard, with a large solution space that grows exponentially with the number of users. To solve the CAQA-AIGC problem with low complexity, a linear programming (LP) guided deep reinforcement learning (DRL) algorithm with an action filter (LPDRL-F) is proposed. Through the LP-guided approach and the action filter, LPDRL-F can transform the original three-dimensional solution space to two dimensions, reducing complexity while improving the learning performance of DRL. Simulations show that compared to existing DRL and generative diffusion model (GDM) algorithms without LP, LPDRL-F converges faster and finds better resource allocation solutions, improving AvgCAQA by more than 10%. With LPDRL-F, CAQA-AIGC can achieve an improvement in AvgCAQA of more than 50% compared to existing schemes focusing solely on CGQ.
 
 
 ## Reinforcement Learning
@@ -319,6 +319,12 @@ Generated on 2026-11-09 via arXiv.
 
 ## Semantic Communication
 
+### [Wave-Domain Semantic ISAC: Holographic Surfaces as Analog Semantic Encoders for Integrated TN-NTN](http://arxiv.org/abs/2611.14094v1)
+
+- **arXiv:** 2611.14094v1 · 2026-11-10 · Shadi Danesh, Pooria Salami, Hesaam Zaravashan et al.
+
+> Semantic communication, near-field operation, and integrated sensing and communication (ISAC) are often considered separately in terrestrial and non-terrestrial networks (TN--NTN). We show how a large electromagnetic aperture can connect them. \textcolor{black}{Nonlocal metasurfaces and holographic apertures act on the spatial spectrum of an incident field and can execute linear projections, which form an early stage of semantic feature extraction, directly in the wave domain before digitisation, thereby reducing the corresponding digital processing burden.} Near-field focusing also provides position-dependent sensing features, allowing the aperture to serve as an analog semantic-ISAC front end on resource-constrained aerial and satellite platforms. We describe the underlying physics, the co-design of constrained analog projections with lightweight digital decoders, and a case study in which a data-adaptive projection outperforms a fully digital baseline in the simulated energy-limited regime while transmitting four times fewer coefficients and using 11.4 times fewer decoder MACs. Finally, we identify relevant 3GPP, ITU-R, and ETSI activities and the remaining standardisation gaps.
+
 ### [Adaptive Pilot Selection for Unified Semantic Communication and Semantic Sensing in ISAC](http://arxiv.org/abs/2609.30891v1)
 
 - **arXiv:** 2609.30891v1 · 2026-09-25 · Muhammad Abubakar Rashid, Muhammad Hannan Akram, Haejoon Jung et al.
@@ -372,12 +378,6 @@ Generated on 2026-11-09 via arXiv.
 - **arXiv:** 2601.12827v1 · 2026-01-19 · Haotian Wang, Dan Wang, Xiaodong Xu et al.
 
 > Semantic communication has emerged as a new paradigm to facilitate the performance of integrated sensing and communication systems in 6G. However, most of the existing works mainly focus on sensing data compression to reduce the subsequent communication overheads, without considering the integrated transmission framework for both the SemCom and sensing tasks. This paper proposes an adaptive source-channel coding and beamforming design framework for integrated sensing and SemCom systems by jointly optimizing the coding rate for SemCom task and the transmit beamforming for both the SemCom and sensing tasks. Specifically, an end-to-end semantic distortion function is approximated by deriving an upper bound composing of source and channel coding induced components, and then a hybrid Cramér-Rao bound (HCRB) is also derived for target position under imperfect time synchronization. To facilitate the joint optimization, a distortion minimization problem is formulated by considering the HCRB threshold, channel uses, and power budget. Subsequently, an alternative optimization algorithm composed of successive convex approximation and fractional programming is proposed to address this problem by decoupling it into two subproblems for coding rate and beamforming designs, respectively. Simulation results demonstrate that our proposed scheme outperforms the conventional deep joint source-channel coding -water filling-zero forcing benchmark.
-
-### [Semantic Communication for Rate-Limited Closed-Loop Distributed Communication-Sensing-Control Systems](http://arxiv.org/abs/2512.19177v1)
-
-- **arXiv:** 2512.19177v1 · 2025-12-22 · Guangjin Pan, Ayça Özçelikkale, Christian Häger et al.
-
-> The growing integration of distributed integrated sensing and communication (ISAC) with closed-loop control in intelligent networks demands efficient information transmission under stringent bandwidth constraints. To address this challenge, this paper proposes a unified framework for goal-oriented semantic communication in distributed SCC systems. Building upon Weaver's three-level model, we establish a hierarchical semantic formulation with three error levels (L1: observation reconstruction, L2: state estimation, and L3: control) to jointly optimize their corresponding objectives. Based on this formulation, we propose a unified goal-oriented semantic compression and rate adaptation framework that is applicable to different semantic error levels and optimization goals across the SCC loop. A rate-limited multi-sensor LQR system is used as a case study to validate the proposed framework. We employ a GRU-based AE for semantic compression and a PPO-based rate adaptation algorithm that dynamically allocates transmission rates across sensors. Results show that the proposed framework effectively captures task-relevant semantics and adapts its resource allocation strategies across different semantic levels, thereby achieving level-specific performance gains under bandwidth constraints.
 
 
 ## Wireless Foundation Models
