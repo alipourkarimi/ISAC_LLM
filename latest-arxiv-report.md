@@ -1,6 +1,6 @@
 # ISAC + AI papers on arXiv
 
-Generated on 2026-11-30 via arXiv.
+Generated on 2026-12-07 via arXiv.
 
 ## Large Language Models (LLMs)
 
@@ -193,6 +193,12 @@ Generated on 2026-11-30 via arXiv.
 
 ## Deep Learning
 
+### [Deep Learning-Based Channel Estimation for Pinching Antenna-Enabled ISAC Systems](http://arxiv.org/abs/2611.41512v1)
+
+- **arXiv:** 2611.41512v1 · 2026-11-30 · Alice Faisal, Mohamed Elsayed, Animesh Yadav et al.
+
+> Pinching antennas (PAs) offer a flexible and energy-efficient architecture for integrated sensing and communication (ISAC) systems. However, the PA-induced propagation structure produces compressed, rank-deficient observations, making channel estimation challenging, especially with limited pilot slots. Consequently, classical estimators struggle due to the resulting underdetermined and ill-conditioned low-rank channel estimation problem. Motivated by this challenge, this work proposes a novel long short-term memory (LSTM)-based learning architecture in which the recurrent structure captures temporal dependencies in the received pilots and enables reliable reconstruction of both communication and sensing channels despite the severe measurement compression. Building on the estimated sensing channel, a near-field multiple signal classification algorithm is further employed to recover target angle and range. The integration of learning-based channel reconstruction with model-based parameter extraction allows the proposed framework to preserve the geometric structure required for high-resolution sensing. Numerical evaluations demonstrate that the proposed LSTM estimator achieves robust and accurate channel reconstruction across a wide range of signal-to-noise ratios and array configurations, including short-pilot and variable-PA settings. Beyond outperforming classical estimation techniques, the architecture also offers substantial computational savings compared with state-of-the-art approaches, while achieving higher accuracy. These results establish the proposed LSTM-driven framework as a practical and computationally efficient solution for future PA-enabled ISAC systems.
+
 ### [Spoofing Wireless Sensing with Metasurface-based Physical Deepfakes](http://arxiv.org/abs/2611.32386v2)
 
 - **arXiv:** 2611.32386v2 · 2026-11-24 · Johannes Kortz, Vignesh Natarajkumar, Christof Paar et al.
@@ -247,14 +253,14 @@ Generated on 2026-11-30 via arXiv.
 
 > Environmental identification in wireless sensing is essential for 6G integrated sensing and communication (ISAC) systems to achieve reliable situational awareness. However, deep learning (DL) models for this task often fail to generalize under domain shift across diverse environments. While the Inter-Instance Variational Auto-encoder (IIns-VAE) learns features of rich representation, its neural classifier remains vulnerable to these distribution changes. In this paper, we propose IIns-VAE+, a hybrid model that combines the IIns-VAE framework with Minimax Risk Classifiers (MRC) to improve adaptability in transfer learning scenarios. We use real-world datasets to evaluate our framework across three transfer learning scenarios, including general to specific room environments, high to low label resolutions, and mixed to specific environments. The experimental results indicate that IIns-VAE+ significantly outperforms baselines, demonstrating its critical value in building adaptable and robust perceptive networks in future 6G systems.
 
-### [Quantum-Assisted Memory-Efficient Training for Parameter-Intensive Wi-Fi-Based Human Activity Recognition](http://arxiv.org/abs/2609.04271v1)
-
-- **arXiv:** 2609.04271v1 · 2026-09-02 · To Truong An, Jie Zhang, Guolin Yin et al.
-
-> Wi-Fi-based human activity recognition (HAR) has become an important part of integrated sensing and communications, paving the way for a range of context-aware services. However, most existing Wi-Fi-based HAR systems rely on deep learning (DL) models that are computationally and memory intensive in both training and inference, which poses significant challenges for real-world deployment. Conventional training requires simultaneous updates of millions of parameters, leading to prohibitive memory consumption. In this paper, we propose a novel quantum-assisted memory-efficient training framework (Q-MET) designed to improve efficiency in both training and inference. Q-MET utilizes a hybrid quantum classical neural network to indirectly generate parameters for HAR models, significantly reducing the trainable parameter count compared to direct optimization. To further support the deployment on resource-constrained devices, we integrate structured pruning during the training phase. Experimental results demonstrate that Q-MET achieves a 90% to 95% reduction in trainable parameters compared with conventional backpropagation-based DL training while maintaining or even exceeding classical classification accuracy. Additionally, Q-MET supports lightweight inference through structured pruning, achieving 75% to 85% model sparsity with less than 2% loss in classification accuracy. To the best of our knowledge, this work represents the first quantum-assisted approach to simultaneously tackle memory inefficiencies in both the training and inference stages of HAR systems.
-
 
 ## Federated Learning
+
+### [ISAC for AI: Sensing Scheduling for Training-Efficient Data Distributions in Federated Learning](http://arxiv.org/abs/2612.07672v1)
+
+- **arXiv:** 2612.07672v1 · 2026-12-04 · Lai Jiang, Kaitao Meng, Christos Masouros
+
+> In this paper, we study a scenario where devices acquire their local training data by sensing the targets in heterogeneous environments and upload model updates over wireless channels. We propose a heterogeneity-aware scheduling policy (HASP) for federated learning (FL) in integrated sensing and communication (ISAC) systems. Prior studies on ISAC-enabled FL have primarily focused on the volume or quality of the sensed data. However, the class composition of the sensed data itself will shape each device's local label distribution, which will impact the learning efficiency. We exploit this connection to actively control the label heterogeneity across devices through sensing scheduling and resource allocation. To capture the effect of the sensing schedule on learning, we quantify the label-distribution deviation of each device by the earth mover's distance (EMD) between its local label distribution and the class-balanced reference. On this basis, we derive a convergence bound of the ISAC-enabled FL framework. The bound depends explicitly on the data-weighted EMD across devices and the volume of sensed data, both of which are direct functions of the sensing schedule in each round. Through this we establish an explicit and tractable relationship between the sensing schedule and the convergence of FL. We then formulate a joint optimization problem for the sensing schedule, beamforming, and bandwidth allocation under the physical-layer constraints, and solve it using a penalty-based successive convex approximation (SCA) algorithm combined with Dinkelbach's method. Numerical results on the FMNIST and CIFAR-10 datasets show that HASP steers the sensed data towards a balanced label composition. Compared with the baselines that maximize the data volume or prioritize communication performance, HASP achieves up to $6\%$ higher test accuracy and converges up to $40\%$ faster.
 
 ### [Task-oriented Framework for Communication-Efficient Federated Learning: From Isolated Optimization to Holistic Synergy](http://arxiv.org/abs/2609.04945v2)
 
@@ -309,12 +315,6 @@ Generated on 2026-11-30 via arXiv.
 - **arXiv:** 2501.16951v1 · 2025-01-28 · Lai Jiang, Kaitao Meng, Murat Temiz et al.
 
 > We propose two cooperative beamforming frameworks based on federated learning (FL) for multi-cell integrated sensing and communications (ISAC) systems. Our objective is to address the following dilemma in multicell ISAC: 1) Beamforming strategies that rely solely on local channel information risk generating significant inter-cell interference (ICI), which degrades network performance for both communication users and sensing receivers in neighboring cells; 2) conversely centralized beamforming strategies can mitigate ICI by leveraging global channel information, but they come with substantial transmission overhead and latency that can be prohibitive for latency-sensitive and source-constrained applications. To tackle these challenges, we first propose a partially decentralized training framework motivated by the vertical federated learning (VFL) paradigm. In this framework, the participating base stations (BSs) collaboratively design beamforming matrices under the guidance of a central server. The central server aggregates local information from the BSs and provides feedback, allowing BSs to implicitly manage ICI without accessing the global channel information. To make the solution scalable for densely deployed wireless networks, we take further steps to reduce communication overhead by presenting a fully decentralized design based on the horizontal federated learning (HFL). Specifically, we develop a novel loss function to control the interference leakage power, enabling a more efficient training process by entirely eliminating local channel information exchange. Numerical results show that the proposed solutions can achieve significant performance improvements comparable to the benchmarks in terms of both communication and radar information rates.
-
-### [Wireless Federated Learning over UAV-enabled Integrated Sensing and Communication](http://arxiv.org/abs/2411.08918v1)
-
-- **arXiv:** 2411.08918v1 · 2024-11-01 · Shaba Shaon, Tien Nguyen, Lina Mohjazi et al.
-
-> This paper studies a new latency optimization problem in unmanned aerial vehicles (UAVs)-enabled federated learning (FL) with integrated sensing and communication. In this setup, distributed UAVs participate in model training using sensed data and collaborate with a base station (BS) serving as FL aggregator to build a global model. The objective is to minimize the FL system latency over UAV networks by jointly optimizing UAVs' trajectory and resource allocation of both UAVs and the BS. The formulated optimization problem is troublesome to solve due to its non-convexity. Hence, we develop a simple yet efficient iterative algorithm to find a high-quality approximate solution, by leveraging block coordinate descent and successive convex approximation techniques. Simulation results demonstrate the effectiveness of our proposed joint optimization strategy under practical parameter settings, saving the system latency up to 68.54\% compared to benchmark schemes.
 
 
 ## Semantic Communication
@@ -382,6 +382,12 @@ Generated on 2026-11-30 via arXiv.
 
 ## Wireless Foundation Models
 
+### [WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model](http://arxiv.org/abs/2612.04901v1)
+
+- **arXiv:** 2612.04901v1 · 2026-12-03 · Xuanyu Liu, Xiang Cheng
+
+> Next-generation wireless networks and embodied intelligent systems increasingly demand deeply integrated sensing and communication to form a unified understanding of the physical world, anticipate its evolution, and support more informed planning and action. However, existing sensing--communication approaches mainly target task-specific fusion or generalizable representation learning, while prevailing world models remain largely vision-centric, overlooking wireless observations and channel dynamics. To bridge this gap, we propose WiFo-MiWorld, a multimodal sensing--communication world model that integrates wireless foundation model priors with a pre-trained dynamics backbone in a shared predictive state space. WiFo-MiWorld first learns predictive multimodal representations through spatiotemporal masked reconstruction and cross-modal alignment, and then adapts the dynamics backbone via parameter-efficient low-rank updates. It learns a predictive world state that supports RGB generation, wireless channel evolution modeling, and embodied trajectory planning. Experiments demonstrate improved multi-task prediction, cross-modal complementarity, few-shot generalization, and transfer across dynamics backbones with favorable computational efficiency.
+
 ### [Radio Echo Representation Learning for Semantic Sensing in Multi-Modal ISAC Systems](http://arxiv.org/abs/2610.15338v1)
 
 - **arXiv:** 2610.15338v1 · 2026-10-11 · Guanping Shang, Anzheng Tang, Kwok Kit Chan et al.
@@ -435,12 +441,6 @@ Generated on 2026-11-30 via arXiv.
 - **arXiv:** 2604.26330v1 · 2026-04-29 · Wenqi Fan, Ning Wei, Ahmad Bazzi et al.
 
 > The integration of multimodal sensing and millimeter-wave (mmWave) communications is a key enabler for highly mobile vehicle-to-infrastructure (V2I) networks. However, continuous high-resolution visual sensing incurs prohibitive computational energy, while delayed sensing information causes severe beam misalignment. This paper establishes a physics-aware multimodal integrated sensing and communication (M-ISAC) framework that mathematically bridges network-layer queuing delays with physical-layer spatial uncertainty via the semantic age of information (AoI). Guided by this relationship, we aim to strike an optimal trade-off between the tracking posterior Cramer-Rao bound (PCRB) and system energy budgets, we formulate a stochastic mixed-integer non-linear programming (MINLP) problem. Addressing the coupled challenges of temporal computing congestion and non-convex constant modulus constraints, we propose a reinforcement learning (RL) framework empowered by a Lyapunov-driven heterogeneous mixture-of-experts (LD-H-MoE) architecture. By strictly decoupling temporal scheduling and spatial phase mapping into specialized subnetworks, the LD-H-MoE circumvents gradient conflicts prevalent in monolithic multi-task learning. Simulations demonstrate that the proposed LD-H-MoE achieves a highly-effective event-triggered sensing policy, yielding superior tracking accuracy and radio-frequency (RF) resilience while guaranteeing edge computing queue stability and long-term energy budgets.
-
-### [WiFo-MiSAC: A Wireless Foundation Model for Multimodal Sensing and Communication Integration via Synesthesia of Machines (SoM)](http://arxiv.org/abs/2604.18255v2)
-
-- **arXiv:** 2604.18255v2 · 2026-04-20 · Xuanyu Liu, Shijian Gao, Boxun Liu et al.
-
-> Current learning-based wireless methods struggle with generalization due to the fragmented processing of communication and sensing data. WiFo-MiSAC addresses this as a task-agnostic foundation model that tokenizes heterogeneous signals into a unified space for self-supervised pre-training. A shared-specific disentangled mixture-of-experts (SS-DMoE) architecture is employed to decouple modality-shared and modality-specific representations, facilitating interaction without cross-modal interference. By combining masked reconstruction with contrastive alignment, the model achieves state-of-the-art performance across downstream tasks, including beam prediction and channel estimation. Experimental results demonstrate robust few-shot adaptation and seamless integration of new modalities, positioning WiFo-MiSAC as a scalable backbone for future integrated sensing and communication systems.
 
 
 ## Agentic AI
